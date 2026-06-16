@@ -1,0 +1,62 @@
+body{
+    background:#a9c3dc;
+}
+
+#wrapper{
+    width:965px;
+    margin:55px auto;
+    background:#6ca4d7;
+}
+
+header{
+    background:#152d42;
+    height:95px;
+    text-align:center;
+
+}
+
+#content{
+    display:flex;
+}
+.box{clear: both; color: rgb(0, 0, 0);border-bottom: 2px solid rgb(46, 105, 71); font-size: 24px;  box-shadow: 5px 5px 5px rgb(27, 47, 37);}
+#nav{
+    width:150px;
+    background-color:rgb(49, 93, 112);
+    padding:35px 25px;
+
+}
+.h1{border: 5px solid rgb(35, 75, 80); background-color: #3a4b67; margin-bottom: 20px;}
+
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    margin-bottom:8px;
+}
+nav a:hover{
+    color: rgb(42, 113, 34);
+    background-color: rgb(58, 137, 103);}
+nav ul li a{
+    text-decoration:none;
+    color:rgb(87, 127, 80);
+    font-size:18px;
+}
+
+.sawir img{width: 100px; height: 120px; float: left; margin-right: 3px;}
+main{
+    flex:1;
+    padding:35px 15px;
+}
+
+
+footer{
+    background:#1467da;
+    color:white;
+    text-align:center;
+    padding:8px;
+    border-top:3px solid #181050;
+    border-bottom:3px solid #5e4113;
+    font-style:italic;
+} 
